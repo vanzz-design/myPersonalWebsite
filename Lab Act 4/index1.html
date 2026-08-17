@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>My Personal Website</title>
+<meta charset="utf-8">
+<link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>My Personal Website</h1>
+  <p>Welcome to my personal website! This website is still on the process of design and development.</p>
+</div>
+
+<div class="menu">
+  <a href="index1.html">Home</a>
+  <a href="profile1.html">Profile</a>
+  <a href="contactus1.html">Contact</a>
+  <a href="calculator.html">Calculator</a>
+</div>
+
+<div class="row">
+  <div class="column side">
+    <h2>Welcome</h2>
+    <p>Welcome to the first version of my personal website!</p>
+    <p id="today-date" class="date-display"></p>
+  </div>
+  
+  <div class="column middle">
+    <h2 style="text-align: center;">Welcome to My Homepage!</h2>
+    <p>Hello! I'm glad you're here. This is the main hub for my personal website, which I am building from scratch as part of my coursework.</p>
+    <br>
+    <figure>
+      <img src="pictures/picture1.jpg" alt="A picture of Vandolph" class="pic1-img">
+      <figcaption style="text-align:center; margin-top:8px; font-style:italic; color:#555555;">A photo of me — JPEG image format</figcaption>
+    </figure>
+    <br>
+  </div>
+</div>
+
+<div class="footer">
+  <p>(c) 2026</p>
+</div>
+
+<script>
+ 
+  window.onload = function () {
+    alert("Hello! This is my personal webpage.\nThank you for visiting.");
+
+    var today = new Date();
+    var options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+    document.getElementById('today-date').textContent = "Today is " + today.toLocaleDateString('en-US', options);
+  };
+</script>
+
+</body>
+</html>
